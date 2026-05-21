@@ -1,20 +1,20 @@
 class SingularmemMcp < Formula
   desc "Model Context Protocol (MCP) server for Singularmem (stdio transport, read-only foundation)."
   homepage "https://github.com/bromso/singularmem"
-  version "0.15.0"
+  version "0.16.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bromso/singularmem/releases/download/v0.15.0/singularmem-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "606c2196a91d27f29cd3124f35dd0a77396d6d8ed972dd9759222b039fc0f9a9"
+      url "https://github.com/bromso/singularmem/releases/download/v0.16.0/singularmem-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "c1248425abd77711b92b4e4d64eba1de2b388a2aeef9cce34fce4a961dd5724b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bromso/singularmem/releases/download/v0.15.0/singularmem-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "fe4ac2f0d8c001e5f797b572c90035d06a274d8807474dbc40348851922ffde3"
+      url "https://github.com/bromso/singularmem/releases/download/v0.16.0/singularmem-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "4c22efe57c6effeae273a52b5f9ab372839eccde42a6c5905399049344682d0d"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/bromso/singularmem/releases/download/v0.15.0/singularmem-mcp-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "ea7b5d030f19342b3ebfbe56f001b299cc03618c05dc652ca0da1f8a6a955f74"
+    url "https://github.com/bromso/singularmem/releases/download/v0.16.0/singularmem-mcp-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "4febcac353c4c60920e80df45288ade9891d58c968e7720cc76167b6a2ed9abd"
   end
   license "Apache-2.0"
 
