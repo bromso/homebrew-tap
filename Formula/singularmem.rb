@@ -1,20 +1,20 @@
 class Singularmem < Formula
   desc "Local-first persistent memory layer for LLM workflows."
   homepage "https://github.com/bromso/singularmem"
-  version "0.15.0"
+  version "0.16.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bromso/singularmem/releases/download/v0.15.0/singularmem-aarch64-apple-darwin.tar.xz"
-      sha256 "95ec7776d4fd0a4b862aa7a725f2858990fefb63e3d5f20daba5764988476498"
+      url "https://github.com/bromso/singularmem/releases/download/v0.16.0/singularmem-aarch64-apple-darwin.tar.xz"
+      sha256 "6a7c374cfd629bc06b17d5deb9cdbc9791f79a2252aa1710e2e9c75c477cf01c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bromso/singularmem/releases/download/v0.15.0/singularmem-x86_64-apple-darwin.tar.xz"
-      sha256 "799798751020a95278132c590fd0317ee11be2e5844af8f9ab7e3c9b0f04d4c2"
+      url "https://github.com/bromso/singularmem/releases/download/v0.16.0/singularmem-x86_64-apple-darwin.tar.xz"
+      sha256 "9c38bd52b6e1fe548ff03c59bafc654fd5ae8b050fbd89200f1147b3cc3156ba"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/bromso/singularmem/releases/download/v0.15.0/singularmem-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "072cd3e7c8332f7fb0fdbb891959b371716b03747438dee8aed345636b5b5745"
+    url "https://github.com/bromso/singularmem/releases/download/v0.16.0/singularmem-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "aeca7bf57d15fef022261e5f811644fbc9a53bd170f28d04914911ac4f7bfb79"
   end
   license "Apache-2.0"
 
